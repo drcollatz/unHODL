@@ -19,7 +19,7 @@
     "ws": "^5.2.3"
   },
   "devDependencies": {
-    "eslint": "^4.19.1",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb-base": "^12.1.0",
     "eslint-plugin-import": "^2.12.0"
   },
